@@ -1,1 +1,3 @@
+WTFPL
+
 Open source/public domain. There is no license, do whatever you want with the mod.
