@@ -293,7 +293,6 @@ doesn't start with Create 6.
 |---|---|---|
 | Farmer's Delight | Yes | Yes |
 | Friends&Foes | Yes | Yes |
-| Iron's Spells | Yes | Yes |
 | Cataclysm | Yes | Yes |
 | Mowzie's Mobs | Yes | Yes |
 | Naturalist | Yes | Yes |
